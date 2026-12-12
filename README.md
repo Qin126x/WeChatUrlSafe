@@ -57,6 +57,9 @@
   "rechecked": true,
   "status": "正常"
 }
+```
+
+---
 
 ### 字段说明
 - `status`：直观中文状态（`正常` / `拦截` / `封禁`）
@@ -104,3 +107,4 @@
 
 - **Telegram 账号**：[@ok126x](https://t.me/ok126x)
 - **直达链接**：[https://t.me/ok126x](https://t.me/ok126x)
+
